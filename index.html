@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indocs Publications — Original Books &amp; E-Books</title>
+  <meta name="description" content="Indocs Publications publishes original books and free e-books. Debut release: Don't Leave Me, Shota by Kamikakera — free e-book on site and hardcover on Amazon &amp; Flipkart by March 2027." />
+  <meta name="keywords" content="Indocs Publications, Indocs Publication, Don't Leave Me Shota, Kamikakera, Just Imagine, 11:11 Norowareta, Loked In You, Indocs Media, Indocs Studios" />
+  <meta name="author" content="Indocs Publications" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://indocspublications.vercel.app/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Indocs Publications" />
+  <meta property="og:title" content="Indocs Publications — Original Books &amp; E-Books" />
+  <meta property="og:description" content="Debut release Don't Leave Me, Shota by Kamikakera coming March 2027: free e-book on site and hardcover on Amazon &amp; Flipkart." />
+  <meta property="og:url" content="https://indocspublications.vercel.app/" />
+  <meta property="og:image" content="https://indocspublications.vercel.app/images/dont-leave-me-shota-web.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <link rel="icon" href="/images/ip-web.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ipVoid: '#060509',
+            ipSurface: '#110E17',
+            ipSurfaceHover: '#191423',
+            ipBorder: '#2C2136',
+            ipRose: '#FF9EC7',
+            ipPink: '#F45EB3',
+            ipMagenta: '#D936E6',
+            ipCyan: '#67E8F9',
+            ipCream: '#FAF4F7',
+            ipMuted: '#B8A8B6'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    ::selection { background-color: #D936E6; color: #FFFFFF; }
+    html, body {
+      background-color: #060509;
+      color: #FAF4F7;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+    .ip-grad-bg {
+      background: linear-gradient(135deg, #FF9EC7 0%, #F45EB3 45%, #D936E6 100%);
+    }
+    .ip-grad-text {
+      background: linear-gradient(95deg, #FFE2EE 0%, #FF9EC7 45%, #E35DFF 85%, #67E8F9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .ip-card {
+      background: linear-gradient(180deg, rgba(22, 17, 30, 0.96) 0%, rgba(13, 10, 18, 0.98) 100%);
+      border: 1px solid rgba(255, 158, 199, 0.16);
+    }
+    .ip-card:hover {
+      border-color: rgba(244, 94, 179, 0.45);
+      box-shadow: 0 18px 42px -14px rgba(217, 54, 230, 0.22);
+    }
+    .ip-glow-frame {
+      box-shadow: 0 24px 60px -15px rgba(217, 54, 230, 0.28), 0 0 0 1px rgba(255, 158, 199, 0.22);
+    }
+    .featured-cover {
+      max-width: 520px;
+      margin-inline: auto;
+    }
+    .featured-cover img {
+      max-height: 520px;
+      width: 100%;
+      object-fit: contain;
+    }
+    .upcoming-cover {
+      max-width: 150px;
+      margin-inline: auto;
+    }
+    .upcoming-cover img {
+      height: 225px;
+      object-fit: cover;
+    }
+    .upcoming-card {
+      max-width: 210px;
+      width: 100%;
+      margin-inline: auto;
+    }
+  </style>
+</head>
+<body class="bg-ipVoid text-ipCream antialiased">
+
+  <!-- Editorial Header -->
+  <header class="sticky top-0 z-40 border-b border-ipRose/15 bg-ipVoid/85 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="#featured" class="flex items-center gap-3 min-w-0 shrink-0">
+        <img src="/images/ip-web.jpg" alt="Indocs Publications Logo" class="h-9 w-9 sm:h-10 sm:w-10 rounded-xl object-cover ring-1 ring-ipRose/30 bg-black shrink-0" />
+        <div class="min-w-0">
+          <span class="font-serif font-bold text-base sm:text-lg tracking-wide text-ipCream block leading-none truncate">Indocs Publications</span>
+          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-ipRose/80 hidden sm:block mt-1">Original Books &amp; E-Books</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-ipMuted whitespace-nowrap">
+        <a href="#featured" class="hover:text-ipRose transition">First Release</a>
+        <a href="#library" class="hover:text-ipRose transition">Upcoming Books</a>
+        <a href="#formats" class="hover:text-ipRose transition">Formats</a>
+        <a href="#ecosystem" class="hover:text-ipRose transition">Indocs Ecosystem</a>
+        <a href="https://indocsmedia.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-ipRose/30 text-ipCream hover:border-ipPink hover:text-ipRose transition">
+          <span>Indocs Media</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-ipCyan"></i>
+        </a>
+      </nav>
+
+      <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-ipSurface border border-ipRose/25 text-ipCream shrink-0">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-ipRose/15 bg-ipSurface/95 backdrop-blur-xl px-4 py-4">
+      <div class="flex flex-col gap-2 max-w-7xl mx-auto">
+        <a href="#featured" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-sm font-medium text-ipCream hover:bg-white/5">First Release: Don't Leave Me, Shota</a>
+        <a href="#library" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-sm font-medium text-ipMuted hover:text-ipCream hover:bg-white/5">Upcoming Books</a>
+        <a href="#formats" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-sm font-medium text-ipMuted hover:text-ipCream hover:bg-white/5">Books &amp; E-Books</a>
+        <a href="#ecosystem" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-sm font-medium text-ipMuted hover:text-ipCream hover:bg-white/5">Indocs Ecosystem</a>
+        <a href="https://indocsmedia.vercel.app" target="_blank" rel="noopener noreferrer" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-sm font-medium text-ipRose hover:bg-white/5 flex items-center justify-between">
+          <span>Indocs Media</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-ipCyan"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="w-full overflow-x-hidden">
+    <!-- Hero: Featured Debut Book -->
+    <section id="featured" class="relative py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-10">
+      <div class="absolute -top-10 left-1/4 w-[320px] sm:w-[460px] h-[320px] sm:h-[460px] rounded-full bg-ipMagenta/15 blur-[130px] pointer-events-none"></div>
+      <div class="absolute bottom-0 right-1/4 w-[240px] sm:w-[360px] h-[240px] sm:h-[360px] rounded-full bg-ipCyan/10 blur-[120px] pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+        <!-- Book Details -->
+        <div class="lg:col-span-6 space-y-5 min-w-0">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ipSurface border border-ipRose/30 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] text-ipRose">
+            <span class="w-2 h-2 rounded-full bg-ipPink shrink-0"></span>
+            <span>First Release • Coming by March 2027</span>
+          </div>
+
+          <div class="space-y-2">
+            <p class="text-xs sm:text-sm uppercase tracking-[0.22em] text-ipCyan font-semibold">By Kamikakera</p>
+            <h1 class="font-serif text-[clamp(2rem,5vw,3.75rem)] font-extrabold leading-[1.06] tracking-tight ip-grad-text break-words">
+              Don't Leave Me, Shota
+            </h1>
+            <p class="font-serif italic text-base sm:text-xl text-ipRose/90">
+              A Dark Romantic Thriller of a Distant Love
+            </p>
+          </div>
+
+          <p class="text-sm sm:text-base text-ipMuted leading-relaxed">
+            Born from a moment of love, jealousy, and quiet heartbreak—when his partner wrote a story leaving him out, he began writing <span class="text-ipCream font-medium">Don't Leave Me, Shota</span>. Even after they patched things up, one question lingered: <span class="italic text-ipRose">what happened to Shota and Mika?</span>
+          </p>
+
+          <!-- Languages -->
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <span class="text-xs uppercase tracking-wider text-ipMuted mr-1">Editions:</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-ipSurface border border-ipRose/25 text-ipCream">English</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-ipSurface border border-ipRose/25 text-ipCream">हिंदी (Hindi)</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-ipSurface border border-ipRose/25 text-ipCream">Hinglish</span>
+          </div>
+
+          <!-- Availability Split -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+            <div class="rounded-2xl bg-ipSurface/90 border border-ipRose/25 p-4 min-w-0">
+              <div class="flex items-center gap-2 text-ipCyan text-xs font-bold uppercase tracking-wider mb-1.5">
+                <i data-lucide="tablet" class="w-4 h-4 shrink-0"></i>
+                <span>E-Book Edition</span>
+              </div>
+              <p class="font-bold text-sm sm:text-base text-ipCream">Free on This Site</p>
+              <p class="text-xs text-ipMuted mt-1">Read online free starting March 2027</p>
+            </div>
+
+            <div class="rounded-2xl bg-ipSurface/90 border border-ipRose/25 p-4 min-w-0">
+              <div class="flex items-center gap-2 text-ipRose text-xs font-bold uppercase tracking-wider mb-1.5">
+                <i data-lucide="book-marked" class="w-4 h-4 shrink-0"></i>
+                <span>Hardcover Edition</span>
+              </div>
+              <p class="font-bold text-sm sm:text-base text-ipCream">Amazon &amp; Flipkart</p>
+              <p class="text-xs text-ipMuted mt-1">Physical print release by March 2027</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book Cover Showcase -->
+        <div class="lg:col-span-6 min-w-0">
+          <div class="featured-cover rounded-3xl ip-card ip-glow-frame p-3 sm:p-5">
+            <div class="relative rounded-2xl overflow-hidden bg-black/70">
+              <img
+                src="/images/dont-leave-me-shota-web.jpg"
+                alt="Don't Leave Me, Shota — Full Book Cover by Kamikakera"
+                class="w-full h-auto object-contain block mx-auto"
+              />
+            </div>
+            <div class="mt-3.5 flex flex-wrap items-center justify-between gap-3 px-1">
+              <div class="text-xs text-ipMuted">
+                <span class="text-ipCream font-semibold">Full Wrap Edition</span> • Back blurb, spine &amp; cover
+              </div>
+              <button
+                type="button"
+                data-cover="/images/dont-leave-me-shota-web.jpg"
+                data-title="Don't Leave Me, Shota — Kamikakera"
+                class="open-lightbox inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold ip-grad-bg text-ipVoid hover:opacity-90 transition"
+              >
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                <span>Inspect Cover</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Releases Grid -->
+    <section id="library" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto border-t border-ipRose/10">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-ipRose mb-2">Publishing Slate</p>
+          <h2 class="font-serif text-2xl sm:text-4xl font-bold tracking-tight text-ipCream">Upcoming Books &amp; Editions</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-ipMuted max-w-md">
+          In-house titles exclusively from Indocs Publications. Click a cover or See More to view its details.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-[700px] mx-auto">
+        <!-- Card 1: Just Imagine -->
+        <article class="upcoming-card ip-card rounded-2xl p-3 flex flex-col items-center justify-between transition min-w-0">
+            <button
+              type="button"
+              data-cover="/images/just-imagine-web.jpg"
+              data-title="Just Imagine — One Thought. Four Girls. Infinite Worlds."
+              data-subtitle="想像してみて。"
+              data-details="Reality is boring. Imagination is endless. One thought. Four girls. Infinite worlds."
+              data-status="Upcoming"
+              class="open-lightbox upcoming-cover w-full rounded-xl overflow-hidden bg-black/60 mb-2 block group focus:outline-none"
+            >
+              <img
+                src="/images/just-imagine-web.jpg"
+                alt="Just Imagine Book Cover"
+                class="w-full aspect-[2/3] object-cover group-hover:scale-[1.02] transition duration-300"
+              />
+            </button>
+            <span class="px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-ipMagenta/15 text-ipRose border border-ipRose/25">Upcoming</span>
+            <button type="button" data-cover="/images/just-imagine-web.jpg" data-title="Just Imagine — One Thought. Four Girls. Infinite Worlds." data-subtitle="想像してみて。" data-details="Reality is boring. Imagination is endless. One thought. Four girls. Infinite worlds." data-status="Upcoming" class="open-lightbox see-more mt-2 inline-flex items-center justify-center px-3 py-1.5 rounded-full border border-ipRose/30 text-[10px] font-semibold text-ipCream hover:border-ipPink transition">
+              See More
+            </button>
+        </article>
+
+        <!-- Card 2: The Norowareta of Time 11:11 -->
+        <article class="upcoming-card ip-card rounded-2xl p-3 flex flex-col items-center justify-between transition min-w-0">
+            <button
+              type="button"
+              data-cover="/images/norowareta-11-11-web.jpg"
+              data-title="The 呪われた (Norowareta) of Time: 11:11 — Kamikakera"
+              data-subtitle="呪われた (Norowareta)"
+              data-details="When wishes become the reason of your death. A dark mystery thriller by Kamikakera."
+              data-status="Upcoming"
+              class="open-lightbox upcoming-cover w-full rounded-xl overflow-hidden bg-black/60 mb-2 block group focus:outline-none"
+            >
+              <img
+                src="/images/norowareta-11-11-web.jpg"
+                alt="The Norowareta of Time 11:11 Cover"
+                class="w-full aspect-[2/3] object-cover group-hover:scale-[1.02] transition duration-300"
+              />
+            </button>
+            <span class="px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-ipMagenta/15 text-ipRose border border-ipRose/25">Upcoming</span>
+            <button type="button" data-cover="/images/norowareta-11-11-web.jpg" data-title="The 呪われた (Norowareta) of Time: 11:11 — Kamikakera" data-subtitle="呪われた (Norowareta)" data-details="When wishes become the reason of your death. A dark mystery thriller by Kamikakera." data-status="Upcoming" class="open-lightbox see-more mt-2 inline-flex items-center justify-center px-3 py-1.5 rounded-full border border-ipRose/30 text-[10px] font-semibold text-ipCream hover:border-ipPink transition">
+              See More
+            </button>
+        </article>
+
+        <!-- Card 3: Loked In You -->
+        <article class="upcoming-card ip-card rounded-2xl p-3 flex flex-col items-center justify-between transition min-w-0">
+            <button
+              type="button"
+              data-cover="/images/loked-in-you-web.jpg"
+              data-title="Loked In You — Indocs Universe"
+              data-subtitle="「君に囚われて」"
+              data-details="I would do anything for you. Part of our shared creative slate with Indocs Studios."
+              data-status="Upcoming"
+              class="open-lightbox upcoming-cover w-full rounded-xl overflow-hidden bg-black/60 mb-2 block group focus:outline-none"
+            >
+              <img
+                src="/images/loked-in-you-web.jpg"
+                alt="Loked In You Cover"
+                class="w-full aspect-[2/3] object-cover group-hover:scale-[1.02] transition duration-300"
+              />
+            </button>
+            <span class="px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-ipMagenta/15 text-ipRose border border-ipRose/25">Upcoming</span>
+            <button type="button" data-cover="/images/loked-in-you-web.jpg" data-title="Loked In You — Indocs Universe" data-subtitle="「君に囚われて」" data-details="I would do anything for you. Part of our shared creative slate with Indocs Studios." data-status="Upcoming" class="open-lightbox see-more mt-2 inline-flex items-center justify-center px-3 py-1.5 rounded-full border border-ipRose/30 text-[10px] font-semibold text-ipCream hover:border-ipPink transition">
+              See More
+            </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Two Formats Only: E-Books & Print Hardcovers -->
+    <section id="formats" class="py-14 sm:py-16 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto border-t border-ipRose/10">
+      <div class="mb-8">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-ipCyan mb-2">How We Publish</p>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-ipCream">Exclusively Our Own Books &amp; E-Books</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="ip-card rounded-3xl p-6 sm:p-8 min-w-0">
+          <div class="w-11 h-11 rounded-2xl bg-ipCyan/10 border border-ipCyan/30 flex items-center justify-center mb-5">
+            <i data-lucide="tablet" class="w-5 h-5 text-ipCyan"></i>
+          </div>
+          <h3 class="font-serif text-xl sm:text-2xl font-bold text-ipCream mb-2.5">Free E-Books on This Site</h3>
+          <p class="text-sm sm:text-base text-ipMuted leading-relaxed">
+            Our digital e-book editions—starting with <span class="text-ipCream font-medium">Don't Leave Me, Shota</span> by March 2027—will be available free directly on Indocs Publications in English, Hindi, and Hinglish.
+          </p>
+        </div>
+
+        <div class="ip-card rounded-3xl p-6 sm:p-8 min-w-0">
+          <div class="w-11 h-11 rounded-2xl bg-ipPink/10 border border-ipPink/30 flex items-center justify-center mb-5">
+            <i data-lucide="shopping-bag" class="w-5 h-5 text-ipRose"></i>
+          </div>
+          <h3 class="font-serif text-xl sm:text-2xl font-bold text-ipCream mb-2.5">Hardcover Editions on Amazon &amp; Flipkart</h3>
+          <p class="text-sm sm:text-base text-ipMuted leading-relaxed">
+            Collector hardcover print books will launch on <span class="text-ipCream font-medium">Amazon</span> and <span class="text-ipCream font-medium">Flipkart</span>. We publish our own original in-house titles only.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosystem -->
+    <section id="ecosystem" class="py-14 sm:py-16 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto">
+      <div class="ip-card rounded-3xl p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+        <div class="lg:col-span-5 space-y-3 min-w-0">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-ipRose">Indocs Ecosystem</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ipCream">Part of IndocsMediaLLP</h2>
+          <p class="text-sm text-ipMuted leading-relaxed">
+            Indocs Publications operates alongside Indocs Media and Indocs Studios in Delhi, India. For press or general inquiries: <a href="mailto:indocsmedia@gmail.com" class="text-ipRose hover:underline">indocsmedia@gmail.com</a>.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4 min-w-0">
+          <a href="https://indocsmedia.vercel.app" target="_blank" rel="noopener noreferrer" class="min-w-0 rounded-2xl bg-ipVoid/80 border border-ipRose/20 hover:border-ipPink/50 p-4 transition flex flex-col gap-3">
+            <img onerror="this.style.display='none'" src="https://indocsmedia.vercel.app/public-imgs/logo.png" alt="Indocs Media" class="w-10 h-10 rounded-xl object-contain bg-ipSurface p-1.5 border border-ipRose/20 shrink-0" />
+            <div class="min-w-0">
+              <p class="font-bold text-sm text-ipCream truncate">Indocs Media</p>
+              <p class="text-xs text-ipMuted">Production &amp; Growth</p>
+            </div>
+          </a>
+
+          <a href="https://indocsstudios.vercel.app" target="_blank" rel="noopener noreferrer" class="min-w-0 rounded-2xl bg-ipVoid/80 border border-ipRose/20 hover:border-ipPink/50 p-4 transition flex flex-col gap-3">
+            <img onerror="this.style.display='none'" src="https://indocsmedia.vercel.app/public-imgs/is.jpeg" alt="Indocs Studios" class="w-10 h-10 rounded-xl object-contain bg-ipSurface p-1.5 border border-ipRose/20 shrink-0" />
+            <div class="min-w-0">
+              <p class="font-bold text-sm text-ipCream truncate">Indocs Studios</p>
+              <p class="text-xs text-ipMuted">Original Films &amp; Anime</p>
+            </div>
+          </a>
+
+          <a href="#featured" class="min-w-0 rounded-2xl bg-ipVoid/80 border border-ipPink/50 p-4 flex flex-col gap-3">
+            <img src="/images/ip-web.jpg" alt="Indocs Publications" class="w-10 h-10 rounded-xl object-cover bg-black border border-ipRose/30 shrink-0" />
+            <div class="min-w-0">
+              <p class="font-bold text-sm text-ipCream truncate">Indocs Publications</p>
+              <p class="text-xs text-ipRose">Books &amp; E-Books</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-ipRose/15 py-8 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ipMuted text-center sm:text-left">
+    <p>&copy; 2023–2026 Indocs Publication • IndocsMediaLLP All Rights Reserved</p>
+    <div class="flex flex-wrap items-center justify-center gap-5">
+      <a href="https://indocsmedia.vercel.app" target="_blank" rel="noopener noreferrer" class="hover:text-ipRose transition">Indocs Media</a>
+      <a href="https://indocsstudios.vercel.app" target="_blank" rel="noopener noreferrer" class="hover:text-ipRose transition">Indocs Studios</a>
+      <a href="mailto:indocsmedia@gmail.com" class="hover:text-ipRose transition">indocsmedia@gmail.com</a>
+    </div>
+  </footer>
+
+  <!-- Full Cover Lightbox Modal -->
+  <div id="coverModal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md p-4 sm:p-8 flex items-center justify-center">
+    <div class="max-w-4xl w-full flex flex-col items-center gap-4">
+      <div class="w-full flex items-center justify-between gap-4">
+        <p id="modalTitle" class="font-serif text-sm sm:text-lg font-bold text-ipCream truncate"></p>
+        <button id="closeModalBtn" type="button" aria-label="Close Preview" class="p-2 rounded-full bg-ipSurface border border-ipRose/30 text-ipCream hover:border-ipPink shrink-0">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="w-full grid grid-cols-1 sm:grid-cols-[minmax(180px,320px)_1fr] gap-5 items-center">
+        <img id="modalImg" src="" alt="Book Cover Preview" class="max-h-[65vh] w-full sm:w-auto max-w-full mx-auto rounded-2xl object-contain ring-1 ring-ipRose/30" />
+        <div class="text-center sm:text-left">
+          <p id="modalSubtitle" class="text-xs sm:text-sm text-ipCyan mb-2"></p>
+          <p id="modalDetails" class="text-sm sm:text-base text-ipMuted leading-relaxed"></p>
+          <span id="modalStatus" class="inline-block mt-4 px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-ipMagenta/15 text-ipRose border border-ipRose/25">Upcoming</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) window.lucide.createIcons();
+
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileMenuBtn?.addEventListener('click', () => mobileMenu?.classList.toggle('hidden'));
+      document.querySelectorAll('.mobile-nav-link').forEach((el) => {
+        el.addEventListener('click', () => mobileMenu?.classList.add('hidden'));
+      });
+
+      const modal = document.getElementById('coverModal');
+      const modalImg = document.getElementById('modalImg');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalSubtitle = document.getElementById('modalSubtitle');
+      const modalDetails = document.getElementById('modalDetails');
+      const modalStatus = document.getElementById('modalStatus');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+
+      document.querySelectorAll('.open-lightbox').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const src = btn.getAttribute('data-cover');
+          const title = btn.getAttribute('data-title');
+          const subtitle = btn.getAttribute('data-subtitle');
+          const details = btn.getAttribute('data-details');
+          const status = btn.getAttribute('data-status');
+          if (modalImg && src) modalImg.setAttribute('src', src);
+          if (modalTitle) modalTitle.textContent = title || '';
+          if (modalSubtitle) modalSubtitle.textContent = subtitle || '';
+          if (modalDetails) modalDetails.textContent = details || '';
+          if (modalStatus) {
+            modalStatus.textContent = status || '';
+            modalStatus.classList.toggle('hidden', !status);
+          }
+          modal?.classList.remove('hidden');
+        });
+      });
+
+      closeModalBtn?.addEventListener('click', () => modal?.classList.add('hidden'));
+      modal?.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.add('hidden');
+      });
+    });
+  </script>
+</body>
+</html>
